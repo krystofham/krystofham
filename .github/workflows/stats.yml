@@ -18,7 +18,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&exclude_repo=prednasky-a-zapisy
+          options: username=${{ github.repository_owner }}&layout=compact&exclude_repo=prednasky-a-zapisy&exclude_repo=autonauver
           path: profile/top-langs.svg
           token: ${{ secrets.PAT_FOR_STATS }} # Použití vašeho nového tokenu
 
